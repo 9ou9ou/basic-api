@@ -1,11 +1,14 @@
+import os
+
 from flask import Flask, jsonify
 
 app = Flask(__name__)
+app_message = os.getenv("APP_MESSAGE", "Hello from Docker!")
 
 
 @app.get("/")
 def index():
-    return jsonify(message="Hello from Docker!")
+    return jsonify(message=app_message)
 
 
 @app.get("/health")

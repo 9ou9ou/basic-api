@@ -1,6 +1,8 @@
 services:
   api:
     build: .
+    environment:
+      APP_MESSAGE: "${APP_MESSAGE:-Hello from Docker Compose!}"
     ports:
       - "8000:8000"
     restart: unless-stopped
