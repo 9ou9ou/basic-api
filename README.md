@@ -24,8 +24,8 @@ APP_MESSAGE="Hello from my environment" docker compose up --build
 
 Open:
 
-- API: http://localhost:8000/
-- Health check: http://localhost:8000/health
+- API: http://localhost:9000/
+- Health check: http://localhost:9000/health
 
 Stop the application:
 
